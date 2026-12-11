@@ -11,9 +11,10 @@
     <link rel="stylesheet" crossorigin href="./assets/index-Dtczw1CQ.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cairo:wght@400;500;600;700&display=swap">
     <style>
-      :root { --font-sans: "Cairo", system-ui, sans-serif; }
+      /* Inter has no Arabic glyphs, so Arabic text falls through to Cairo */
+      :root { --font-sans: "Inter", "Cairo", system-ui, sans-serif; }
     </style>
   </head>
   <body>
