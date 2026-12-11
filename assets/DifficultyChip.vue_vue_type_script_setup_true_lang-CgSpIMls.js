@@ -1,0 +1,1 @@
+import{d as a,c as n,n as s,t as l,u as c,q as o,o as i}from"./index-6wLlFDz2.js";const m=a({__name:"DifficultyChip",props:{level:{}},setup(e){const t={beginner:"text-ok",intermediate:"text-warn",advanced:"text-bad"};return(r,p)=>(i(),n("span",{class:s(["chip",t[e.level]])},l(c(o)[e.level]),3))}});export{m as _};
